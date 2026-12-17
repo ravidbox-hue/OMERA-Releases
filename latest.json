@@ -1,0 +1,8 @@
+{
+  "versionCode": 5,
+  "versionName": "0.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/ravidbox-hue/OMERA-Releases/main/apk/OMERA-V0.3.2-Android-TV.apk",
+  "sizeBytes": 45421378,
+  "sha256": "127e62f21a1a3f8d7c18191f4a90611335b66ca8531ea50a64b564df9c827b08",
+  "releaseNotes": "First Android TV release of OMERA. Play the Disco Fever vertical slice with the TV remote. The game includes the original OMERA launcher icon and a dedicated channel for future updates."
+}
